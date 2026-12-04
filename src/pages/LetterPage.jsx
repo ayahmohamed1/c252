@@ -32,6 +32,18 @@ export default function LetterPage({ back, content }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
         >
+          {l.birthdayTitle && (
+            <motion.h1
+              className={styles.birthdayTitle}
+              dir="ltr"
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.35 }}
+            >
+              {l.birthdayTitle}
+            </motion.h1>
+          )}
+
           {lines.map((line, i) =>
             line.trim() === '' ? (
               <div key={i} className={styles.spacer} />

@@ -54,6 +54,19 @@
   );
 }
 
+.birthdayTitle {
+  margin: 0 0 1.25rem;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: clamp(1.8rem, 6vw, 2.8rem);
+  line-height: 1.15;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: var(--red);
+  text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(255, 77, 121, 0.16);
+}
+
 .line {
   font-family: var(--font-hand);
   font-size: 1.25rem;

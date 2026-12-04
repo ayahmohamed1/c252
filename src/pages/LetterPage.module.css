@@ -55,7 +55,7 @@
 }
 
 .birthdayTitle {
-  margin: 0 0 1.25rem;
+  margin: 0;
   text-align: center;
   font-family: var(--font-body);
   font-size: clamp(1.8rem, 6vw, 2.8rem);
@@ -65,6 +65,16 @@
   color: var(--red);
   text-transform: uppercase;
   text-shadow: 0 2px 12px rgba(255, 77, 121, 0.16);
+}
+
+.from {
+  margin: 0.35rem 0 1.25rem;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #111111;
 }
 
 .line {

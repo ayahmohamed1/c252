@@ -44,6 +44,18 @@ export default function LetterPage({ back, content }) {
             </motion.h1>
           )}
 
+          {l.from && (
+            <motion.p
+              className={styles.from}
+              dir="rtl"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.42 }}
+            >
+              {l.from}
+            </motion.p>
+          )}
+
           {lines.map((line, i) =>
             line.trim() === '' ? (
               <div key={i} className={styles.spacer} />

@@ -44,16 +44,16 @@ const content = {
   },
 
   memories: {
-    title: 'our memories',
+    title: 'us',
     returnButton: 'RETURN',
     images: [
-      { src: '/images/memory1.jpg', label: '❤️', tag: 'my fav' },
-      { src: '/images/memory2.jpg', label: '❤️', tag: 'cute' },
-      { src: '/images/memory3.jpg', label: '❤️', tag: 'forever' },
-      { src: '/images/memory4.jpg', label: '❤️', tag: 'love' },
-      { src: '/images/memory5.jpg', label: '❤️', tag: 'always' },
-      { src: '/images/memory6.jpg', label: '❤️', tag: 'mine' },
-      { src: '/images/memory7.jpg', label: '❤️', tag: 'us' },
+      { src: '/images/memory1.jpg', label: '💕', tag: 'my fav' },
+      { src: '/images/memory2.jpg', label: '💕', tag: 'cute' },
+      { src: '/images/memory3.jpg', label: '💕', tag: 'forever' },
+      { src: '/images/memory4.jpg', label: '💕', tag: 'love' },
+      { src: '/images/memory5.jpg', label: '💕', tag: 'always' },
+      { src: '/images/memory6.jpg', label: '💕', tag: 'mine' },
+      { src: '/images/memory7.jpg', label: '💕', tag: 'us' },
     ],
   },
 
@@ -65,32 +65,33 @@ const content = {
     flowerName: 'TULIP',
     flowerSubtitle: 'just like you — rare & beautiful',
     poems: [
-      `"You will always have a special place in my heart."`,
-      `"Life is more beautiful with you by my side."`,
+      `"only you forever "`,
+      `"i will always choose you "`,
       `"No matter what happens, I will always be here."`,
       `"You are my favorite person and safest place."`,
-      `"I am forever grateful that life brought me you."`,
-      `"You deserve all the happiness this world can offer."`,
-      `"Every year with you makes life more meaningful."`,
+      `"i would do anything for you "`,
+      `"I'll love you forever "`,
+      `" in every universe, it will always be you"`,
       `"I hope we never stop choosing each other. "`,
     ],
   },
 
   song: {
-    title: 'our song',
+    title: 'love u jojo',
     returnButton: 'RETURN',
     // Put your .mp3 in public/music/ and update this path:
     audioSrc: '/music/music.mp3',
-    remindsText: 'this song always makes me think of you',
-    songTitle: 'our song',
+    remindsText: 'happy birthday',
+    songTitle: 'A song',
     artist: 'for you 🎵',
-    highlight: 'every lyric feels like us 💕',
+    highlight: 'i love you my little angel',
   },
 
   letter: {
     title: 'a letter',
     returnButton: 'RETURN',
     birthdayTitle: 'HAPPY BIRTHDAY',
+    from: 'من نواف',
     message: `جمان، كل عام وانتي بخير يا أجمل وأحن إنسانة بحياتي، وكل عام وانتي أقرب لقلبي من كل سنة راحت، وكل عام وانتي بخير وسعادة وراحة بال، يا رب تكون هالسنة من أجمل سنين عمرك، وتكون مليانة بالأشياء الحلوة اللي تشبه قلبك، وتتحقق فيها كل أمنياتك وأحلامك، وتشوفين فيها من الفرح أضعاف كل التعب اللي مريتي فيه.
 
 يمكن ما أعرف أعبّر بالشكل اللي يليق فيك، ويمكن أحيانًا تعجزني الكلمات وما أعرف أوصف لك قد إيش انتي غالية عندي، بس اليوم بالذات أبي أحاول أقول لك كل الكلام اللي بقلبي، وأبيك تعرفين إن وجودك بحياتي مو شيء عادي أبدًا، وإنك من أجمل الأشياء اللي صارت لي، ومن الأشخاص اللي مهما حاولت أوصف مكانتهم ما راح أوفيهم حقهم.
